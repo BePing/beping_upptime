@@ -7,7 +7,7 @@ sites:
   - name: BePing Backends x AFTT/VTTL connectivity
     url: https://api-v2.beping.be/v1/health
   - name: AFTT API
-    url: https://api.aftt.be/?wsdl
+    url: https://resultats.aftt.be/api/?wsdl
   - name: VTTL API
     url: https://api.vttl.be/?wsdl
 status-website:
